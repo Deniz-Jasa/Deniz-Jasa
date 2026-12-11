@@ -1,11 +1,9 @@
-### Hi!
+Hey, I'm Deniz, a Software Engineer at [Mercury](https://mercury.com/) based in New York City.
 
-I'm Deniz. I'm currently a Software Engineer at [Mercury](https://mercury.com/) based in Ottawa, Canada. I first joined Mercury as a summer intern, where I learned a ton about observability and performance engineering work. If you're curious, here's a [small preview into the kinds of problems](https://jkeuhlen.com/2025/08/04/Silly-Computations.html) my manager and I tackled that summer.
+I started at Mercury as a summer intern in 2025, where I learned and worked on observability and performance engineering in Haskell. Here's a [small preview of the types of problems](https://jkeuhlen.com/2025/08/04/Silly-Computations.html) my manager and I tackled that summer. The authentic culture, constant learning, and mentorship are a big part of why I came back full time.
 
-Before graduating, I also spent a semester abroad at Sorbonne Université in Paris, where I took graduate courses in ML, Quantum Physics, and Bioinformatics, while maximizing the rest of my time traveling, meeting new people, and improving my French. If you're passionate about any these subjects or traveling in general, hit me up, I enjoy chatting about it :)
+Before graduating, I spent a semester abroad at Sorbonne Université in Paris studying ML, quantum physics, and bioinformatics for fun, and the rest of my time traveling and practicing my French :)
 
-I'm also a huge proponent of hackathons. A few years ago, I restarted and led my university's hackathon, uOttaHack. If you're interested, check out this blog post I wrote about the experience and how it helped me grow as an builder and aspiring founder.
+I'm also very passionate about hackathons. In college, I restarted and led [organizing my university's hackathon](https://denizjasarbasic.com/blog/building-a-hackathon-community). That experience shaped what I love working on and who I love working with, and it pushed me to grow as a builder and aspiring founder.
 
-Feel free to connect, and enjoy the site!
-
-https://denizjasarbasic.com/
+Always happy to chat about any of this, so don't be a stranger. More on my [personal site](https://denizjasarbasic.com/).
